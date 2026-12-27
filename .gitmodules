@@ -1,0 +1,3 @@
+[submodule "examples/quanttide-blender-lab"]
+	path = examples/quanttide-blender-lab
+	url = https://github.com/quanttide/quanttide-blender-lab.git

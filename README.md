@@ -11,6 +11,10 @@
 
 ## 结构
 
+| 路径 | 仓库 | 说明 |
+|:--|:--|:--|
+| `examples/quanttide-blender-lab` | [quanttide-blender-lab](https://github.com/quanttide/quanttide-blender-lab) | Blender 适配实验室：接口与信息架构原型 |
+
 其余随实现演进补充。
 
 ## 许可
